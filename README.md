@@ -277,8 +277,8 @@ Run inference in a second terminal once the server is ready.
 ```bibtex
 @misc{unlimitedsvg2026,
   title  = {Unlimited SVG Works: Trace On -- Projection of Visual Worlds into SVG-Anything},
-  author = {[Author List]},
+  author = {Baidu ERNIE, Multimodal Team},
   year   = {2026},
-  url    = {[URL]}
+  url    = {https://unlimited-svg.github.io/}
 }
 ```
